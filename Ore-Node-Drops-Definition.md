@@ -1,0 +1,1 @@
+When a drill finishes operating, it chooses which [loot table](https://minecraft.wiki/w/Loot_table) of `earth`, `common`, or `rare` to roll for (see [[Ore Node Definition|ore-node-definition]])
